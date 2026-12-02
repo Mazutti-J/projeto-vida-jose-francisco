@@ -8,8 +8,6 @@
     --cinza: rgba(175, 147, 180, 0.75);
     --rosa: rgba(255, 1, 136, 0.75);
     --rosa-principal: rgb(219, 95, 132);
-    --laranja: rgba(255, 1, 132, 0.75);
-    --amarelo: #e15b8c;
     --amarelo-sombra: rgba(255, 154, 1, 60%);
     /* --botao-ativo: rgba(55, 84, 94, 0); */
     --botao-inativo: rgba(55, 84, 94, 30%);
@@ -20,7 +18,7 @@
 body {
     /* background-color: var(--cor-de-fundo); */
     background: radial-gradient(circle,var(--cor-de-fundo) 0%,var(--cor-de-fundo-vignette) 100%);
-    color: var(--amarelo);
+    color: var(--rosa-principal);
     font-family: 'Chakra Petch', sans-serif;
 }
 
@@ -47,11 +45,12 @@ iframe {
     text-align: left;
     width: 100%;
     font-size: 32px;
-    text-shadow: 3px 3px 6px var(--amarelo-sombra);
+    text-shadow: 3px 3px 6px var(--rosa);
 }
 
 .titulo-principal span {
-    color: var(--laranja);
+    color: var(--branco);
+    text-shadow: 3px 3px 6px var(--cinza);
 }
 
 .botao {
