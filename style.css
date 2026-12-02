@@ -6,7 +6,7 @@
     --verde: rgb(255 154 1 / 75%);
     --branco: #e1c95b;
     --branco-sombra: rgba(255, 154, 1, 0.6);
-    --botao-ativo: rgba(55, 84, 94, 0);
+    /* --botao-ativo: rgba(55, 84, 94, 0); */
     --botao-inativo: rgba(55, 84, 94, 0.282);
     --texto-fundo: rgb(4 43 83 / 50%);
     --texto-fundo-vignette: rgb(55, 17, 43);
@@ -97,9 +97,9 @@ iframe {
     left: 20%;
     right: 20%;
     height: 3px;
-    background-color: var(--verde);
+    background-color: var(--botao-inativo);
     border-radius: 3px;
-    box-shadow: 0 0 10px var(--verde);
+    box-shadow: 0 0 10px var(--botao-inativo);
 }
 
 .abas-textos {
