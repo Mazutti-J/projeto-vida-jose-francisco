@@ -50,7 +50,6 @@ contadores[3].textContent = calculaTempo(tempoObjetivo4);
 
   function atualizaCronometro(){
     for (let i = 0; i < contadores.length; i++){
-      //contadores[i].textContent = calculaTempo(tempos[i]);
       document.getElementById("dias" + i).textContent = calculaTempo(tempo[i])[0];
       document.getElementById("horas" + i).textContent = calculaTempo(tempo[i])[1];
       document.getElementById("min" + i).textContent = calculaTempo(tempo[i])[2];
