@@ -3,19 +3,20 @@
 :root {
     --cor-de-fundo: #0d0023;
     --cor-de-fundo-vignette: #000000;
-    --verde: rgb(255 154 1 / 75%);
-    --branco: #e1c95b;
-    --branco-sombra: rgba(255, 154, 1, 0.6);
+    --branco: rgba(228, 204, 229, 75%);
+    --laranja: rgb(255 154 1 / 75%);
+    --amarelo: #e1c95b;
+    --amarelo-sombra: rgba(255, 154, 1, 60%);
     /* --botao-ativo: rgba(55, 84, 94, 0); */
-    --botao-inativo: rgba(55, 84, 94, 0.282);
+    --botao-inativo: rgba(55, 84, 94, 30%);
     --texto-fundo: rgb(4 43 83 / 50%);
-    --texto-fundo-vignette: rgb(55, 17, 43);
+    --texto-fundo-vignette: rgb(55, 17, 43, 100%);
 }
 
 body {
     /* background-color: var(--cor-de-fundo); */
     background: radial-gradient(circle,var(--cor-de-fundo) 0%,var(--cor-de-fundo-vignette) 100%);
-    color: var(--branco);
+    color: var(--amarelo);
     font-family: 'Chakra Petch', sans-serif;
 }
 
@@ -42,18 +43,18 @@ iframe {
     text-align: left;
     width: 100%;
     font-size: 32px;
-    text-shadow: 3px 3px 6px var(--branco-sombra);
+    text-shadow: 3px 3px 6px var(--amarelo-sombra);
 }
 
 .titulo-principal span {
-    color: var(--verde);
+    color: var(--laranja);
 }
 
 .botao {
     font-family: "Chakra Petch", sans-serif;
     /* background-color: var(--botao-inativo); */
     background-color: var(--cor-de-fundo);
-    color: var(--branco);
+    color: var(--amarelo);
     display: flex;
     justify-content: center;
     padding: 1em;
@@ -97,9 +98,9 @@ iframe {
     left: 20%;
     right: 20%;
     height: 3px;
-    background-color: var(--verde);
+    background-color: var(--laranja);
     border-radius: 3px;
-    box-shadow: 0 0 10px var(--verde);
+    box-shadow: 0 0 10px var(--laranja);
 }
 
 .abas-textos {
@@ -120,11 +121,12 @@ iframe {
 .aba-conteudo-titulo-principal {
     font-size: 28px;
     text-align: center;
+    color: var(--branco);
 }
 
 .aba-conteudo-titulo-secundario {
     text-align: center;
-    color: var(--verde);
+    color: var(--laranja);
     text-transform: uppercase;
 }
 
@@ -143,11 +145,11 @@ iframe {
 .contador-digito-numero {
     font-size: 80px;
     margin: 0;
-    text-shadow: 3px 3px 6px var(--branco-sombra);
+    text-shadow: 3px 3px 6px var(--amarelo-sombra);
 }
 
 .contador-digito-texto {
-    color: var(--verde);
+    color: var(--laranja);
     font-size: 20px;
     margin: 0;
 }
