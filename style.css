@@ -51,7 +51,7 @@ iframe {
 
 .botao {
     font-family: "Chakra Petch", sans-serif;
-    background-color: var(--botao-inativo);
+    background-color: rgba(255, 255, 255, 0.03); /* Bem sutil */
     color: var(--branco);
     display: flex;
     justify-content: center;
@@ -59,10 +59,8 @@ iframe {
     font-size: 18px;
     align-items: center;
     width: 100%;
-    border-bottom: 4px solid var(--botao-ativo);
-    border-left: 2px solid var(--botao-ativo);
-    border-right: 2px solid var(--botao-ativo); 
-    border-top: none;
+    border: none;
+    transition: background-color 0.3s ease;
 }
 
 .botao:first-child {
@@ -71,11 +69,29 @@ iframe {
 
 .botoes {
     display: block;
+    /* Se quiser que a barra de botões inteira tenha o degradê contínuo como base */
+    background: radial-gradient(circle, var(--texto-fundo) 0%, var(--texto-fundo-vignette) 100%);
+    border-radius: 40px 40px 0 0;
+    overflow: hidden; /* Garante que os cantos arredondados dos botões extremos apareçam */
 }
 
 .botao.ativo {
-    background-color: var(--botao-ativo);
-    border-bottom: 4px solid var(--verde);
+    /* O botão ativo fica totalmente transparente para mostrar 100% o fundo/degradê */
+    background-color: transparent;
+    /* Se quiser uma linha indicadora moderna embaixo em vez de borda grossa: */
+    position: relative;
+}
+
+.botao.ativo::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 20%;
+    right: 20%;
+    height: 3px;
+    background-color: var(--verde);
+    border-radius: 3px;
+    box-shadow: 0 0 10px var(--verde); /* Um brilho neon leve */
 }
 
 .abas-textos {
