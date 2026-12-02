@@ -43,15 +43,16 @@ iframe {
 }
 
 .titulo-principal {
+    color: var(--azul-principal);
     text-align: left;
     width: 100%;
     font-size: 32px;
-    text-shadow: 3px 3px 6px var(--branco-principal);
+    text-shadow: 3px 3px 6px var(--azul);
 }
 
 .titulo-principal span  {
-    color: var(--azul-principal);
-    text-shadow: 3px 3px 6px var(--azul);
+    color: var(--branco);
+    text-shadow: 3px 3px 6px var(--cinza);
 }
 
 .botao {
