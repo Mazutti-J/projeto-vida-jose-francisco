@@ -52,7 +52,7 @@ iframe {
 .botao {
     font-family: "Chakra Petch", sans-serif;
     /* background-color: var(--botao-inativo); */
-    background-color: rgba(255, 255, 255, 0.03); /* Bem sutil */
+    background-color: var(--botao-inativo);
     color: var(--branco);
     display: flex;
     justify-content: center;
@@ -97,9 +97,9 @@ iframe {
     left: 20%;
     right: 20%;
     height: 3px;
-    background-color: var(--botao-inativo);
+    background-color: var(--verde);
     border-radius: 3px;
-    box-shadow: 0 0 10px var(--botao-inativo);
+    box-shadow: 0 0 10px var(--verde);
 }
 
 .abas-textos {
