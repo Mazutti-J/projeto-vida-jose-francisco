@@ -9,13 +9,12 @@
     --botao-ativo: rgb(14 80 101);
     --botao-inativo: rgb(55 84 94 / 50%);
     --texto-fundo: rgb(4 43 83 / 50%);
-    --texto-fundo-vignette: rgb(150, 108, 12);
-    --texto-fundo-vignette2: rgb(55, 17, 43);
+    --texto-fundo-vignette: rgb(55, 17, 43);
 }
 
 body {
     /* background-color: var(--cor-de-fundo); */
-    background: radial-gradient(circle,var(--cor-de-fundo) 60%,var(--cor-de-fundo-vignette) 100%);
+    background: radial-gradient(circle,var(--cor-de-fundo) 100%,var(--cor-de-fundo-vignette) 60%);
     color: var(--branco);
     font-family: 'Chakra Petch', sans-serif;
 }
@@ -81,7 +80,7 @@ iframe {
 
 .abas-textos {
     /* background-color: var(--texto-fundo); */
-    background: radial-gradient(circle,var(--texto-fundo-vignette) 50%,var(--texto-fundo-vignette2) 50%,var(--texto-fundo) 50%);
+    background: radial-gradient(circle,var(--texto-fundo-vignette) 50%,var(--texto-fundo) 50%);
     padding: 40px;
     border-radius: 0 0 40px 40px;
 }
