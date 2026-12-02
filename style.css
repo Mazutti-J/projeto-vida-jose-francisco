@@ -38,7 +38,7 @@ iframe {
     text-align: left;
     width: 100%;
     font-size: 32px;
-     filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.5));
+    filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.5));
 }
 
 .titulo-principal span {
@@ -92,6 +92,7 @@ iframe {
 .aba-conteudo-titulo-principal{
     font-size: 28px;
     text-align: center;
+    filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.5));
 }
 
 .aba-conteudo-titulo-secundario{
