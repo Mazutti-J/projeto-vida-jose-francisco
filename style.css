@@ -3,16 +3,17 @@
 :root {
     --cor-de-fundo: #0d0023;
     --cor-de-fundo-vignette: #000000;
-    --branco: rgba(228, 204, 229, 0.75);
-    --branco-principal: rgba(242, 230, 238, 0.75);
-    --cinza: rgba(175, 147, 180, 0.75);
-    --rosa: rgba(255, 1, 136, 0.75);
-    --rosa-principal: rgb(219, 95, 132);
-    --amarelo-sombra: rgba(255, 154, 1, 60%);
+    --branco: #e4cce5bf;
+    --branco-principal: #f2e6eebf;
+    --cinza: #af93b4bf;
+    --rosa: #ff0188bf;
+    --rosa-principal: #db5f84;
+    --azul: #7f0092de;
+    --azul-principal: #360092de;
     /* --botao-ativo: rgba(55, 84, 94, 0); */
-    --botao-inativo: rgba(55, 84, 94, 30%);
-    --texto-fundo: rgb(4 43 83 / 50%);
-    --texto-fundo-vignette: rgb(55, 17, 43, 100%);
+    --botao-inativo: #37545e4d;
+    --texto-fundo: #042b5380;
+    --texto-fundo-vignette: #37112b;
 }
 
 body {
@@ -45,17 +46,12 @@ iframe {
     text-align: left;
     width: 100%;
     font-size: 32px;
-    text-shadow: 3px 3px 6px var(--rosa);
+    text-shadow: 3px 3px 6px var(--branco-principal);
 }
 
 .titulo-principal span  {
-    color: var(--branco);
-    text-shadow: 3px 3px 6px var(--cinza);
-}
-
-.titulo-principal span.branco-principal {
-    color: var(--branco-principal);
-    text-shadow: 3px 3px 6px var(--branco);
+    color: var(--azul-principal);
+    text-shadow: 3px 3px 6px var(--azul);
 }
 
 .botao {
