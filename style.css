@@ -102,9 +102,9 @@ iframe {
     left: 20%;
     right: 20%;
     height: 3px;
-    background-color: var(--laranja);
+    background-color: var(--rosa-principal);
     border-radius: 3px;
-    box-shadow: 0 0 10px var(--laranja);
+    box-shadow: 0 0 10px var(--rosa-principal);
 }
 
 .abas-textos {
