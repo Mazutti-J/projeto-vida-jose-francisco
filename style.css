@@ -8,8 +8,8 @@
     --cinza: rgba(175, 147, 180, 0.75);
     --rosa: rgba(255, 1, 136, 0.75);
     --rosa-principal: rgb(219, 95, 132);
-    --laranja: rgb(255 154 1 / 75%);
-    --amarelo: #e1c95b;
+    --laranja: rgba(255, 1, 132, 0.75);
+    --amarelo: #e15b8c;
     --amarelo-sombra: rgba(255, 154, 1, 60%);
     /* --botao-ativo: rgba(55, 84, 94, 0); */
     --botao-inativo: rgba(55, 84, 94, 30%);
