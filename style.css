@@ -80,7 +80,7 @@ iframe {
 
 .abas-textos {
     /* background-color: var(--texto-fundo); */
-    background: radial-gradient(circle,var(--texto-fundo-vignette) 60%,var(--texto-fundo) 100%);
+    background: radial-gradient(circle,var(--texto-fundo-vignette) 50%,var(--texto-fundo) 50%);
     padding: 40px;
     border-radius: 0 0 40px 40px;
 }
