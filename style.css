@@ -14,7 +14,7 @@
 
 body {
     /* background-color: var(--cor-de-fundo); */
-    background: radial-gradient(circle,var(--cor-de-fundo) 100%,var(--cor-de-fundo-vignette) 60%);
+    background: radial-gradient(circle,var(--cor-de-fundo) 90%,var(--cor-de-fundo-vignette) 60%);
     color: var(--branco);
     font-family: 'Chakra Petch', sans-serif;
 }
