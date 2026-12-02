@@ -48,9 +48,14 @@ iframe {
     text-shadow: 3px 3px 6px var(--rosa);
 }
 
-.titulo-principal span {
+.titulo-principal span  {
     color: var(--branco);
     text-shadow: 3px 3px 6px var(--cinza);
+}
+
+.branco-principal {
+    color: var(--branco-principal);
+    text-shadow: 3px 3px 6px var(--branco);
 }
 
 .botao {
