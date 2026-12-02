@@ -38,6 +38,7 @@ iframe {
     text-align: left;
     width: 100%;
     font-size: 32px;
+    text-shadow: 3px 3px 6px rgba(255, 154, 1, 0.6);
 }
 
 .titulo-principal span {
@@ -113,6 +114,7 @@ iframe {
 .contador-digito-numero {
     font-size: 80px;
     margin: 0;
+    text-shadow: 3px 3px 6px rgba(255, 154, 1, 0.6);
 }
 
 .contador-digito-texto {
