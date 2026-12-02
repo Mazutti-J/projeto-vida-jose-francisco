@@ -147,13 +147,14 @@ iframe {
 }
 
 .contador-digito-numero {
+    color: var(--rosa-principal);
     font-size: 80px;
     margin: 0;
     text-shadow: 3px 3px 6px var(--amarelo-sombra);
 }
 
 .contador-digito-texto {
-    color: var(--laranja);
+    color: var(--rosa);
     font-size: 20px;
     margin: 0;
 }
