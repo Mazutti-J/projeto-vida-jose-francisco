@@ -3,7 +3,8 @@
 :root {
     --cor-de-fundo: #0d0023;
     --cor-de-fundo-vignette: #000000;
-    --branco: rgba(228, 204, 229, 75%);
+    --branco: rgba(228, 204, 229, 0.75);
+    --cinza: rgba(206, 173, 207, 0.75);
     --laranja: rgb(255 154 1 / 75%);
     --amarelo: #e1c95b;
     --amarelo-sombra: rgba(255, 154, 1, 60%);
