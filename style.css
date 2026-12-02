@@ -4,6 +4,7 @@
     --cor-de-fundo: #070013;
     --verde: rgb(255 154 1 / 75%);
     --branco: #e1c95b;
+    --branco-sombra: rgba(255, 154, 1, 0.6);
     --botao-ativo: rgb(14 80 101);
     --botao-inativo: rgb(55 84 94 / 50%);
     --texto-fundo: rgb(4 43 83 / 50%);
@@ -38,7 +39,7 @@ iframe {
     text-align: left;
     width: 100%;
     font-size: 32px;
-    text-shadow: 3px 3px 6px rgba(255, 154, 1, 0.6);
+    text-shadow: 3px 3px 6px var(--branco-sombra);
 }
 
 .titulo-principal span {
@@ -114,7 +115,7 @@ iframe {
 .contador-digito-numero {
     font-size: 80px;
     margin: 0;
-    text-shadow: 3px 3px 6px rgba(255, 154, 1, 0.6);
+    text-shadow: 3px 3px 6px var(--branco-sombra);
 }
 
 .contador-digito-texto {
