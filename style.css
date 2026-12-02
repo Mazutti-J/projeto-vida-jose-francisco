@@ -150,7 +150,7 @@ iframe {
     color: var(--rosa-principal);
     font-size: 80px;
     margin: 0;
-    text-shadow: 3px 3px 6px var(--amarelo-sombra);
+    text-shadow: 3px 3px 6px var(--texto-fundo-vignette);
 }
 
 .contador-digito-texto {
