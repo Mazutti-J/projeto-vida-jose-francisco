@@ -144,5 +144,5 @@ top: 0;
 left: 0;
 width: 100%;
 height: 100%;
-box-shadow: inset 0 0 200px rgba(0, 0, 0, 0.9);
+box-shadow: inset 0 0 200px var(--texto-fundo);
 }
