@@ -8,8 +8,8 @@
     --cinza: #af93b4bf;
     --rosa: #ff0188bf;
     --rosa-principal: #db5f84;
-    --azul: #55248dde;
-    --azul-principal: #7562adde;
+    --azul: #2a1a46;
+    --azul-principal: #524072;
     /* --botao-ativo: rgba(55, 84, 94, 0); */
     --botao-inativo: #37545e4d;
     --texto-fundo: #042b5380;
@@ -51,8 +51,7 @@ iframe {
 }
 
 .titulo-principal span  {
-    color: var(--branco);
-    text-shadow: 3px 3px 6px var(--cinza);
+    color: var(--azul);
 }
 
 .botao {
