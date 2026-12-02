@@ -84,7 +84,8 @@ iframe {
 }
 
 .botao.ativo {
-    background-color: var(--botao-ativo);
+    /* background-color: var(--botao-ativo); */
+    background-color: transparent;
     border-bottom: 4px solid var(--verde);
     position: relative;
 }
