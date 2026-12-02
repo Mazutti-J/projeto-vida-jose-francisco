@@ -53,7 +53,7 @@ iframe {
     text-shadow: 3px 3px 6px var(--cinza);
 }
 
-.branco-principal {
+.titulo-principal span.branco-principal {
     color: var(--branco-principal);
     text-shadow: 3px 3px 6px var(--branco);
 }
