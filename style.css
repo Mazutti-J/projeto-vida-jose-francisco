@@ -3,17 +3,22 @@
 :root {
     --cor-de-fundo: #0d0023;
     --cor-de-fundo-vignette: #000000;
+
+    --texto-fundo: #042b5380;
+    --texto-fundo-vignette: #37112b;
+
     --branco: #e4cce5bf;
     --branco-principal: #f2e6eebf;
     --cinza: #af93b4bf;
+
     --rosa: #ff0188bf;
     --rosa-principal: #db5f84;
+
     --azul: #2a1a46;
     --azul-principal: #524072;
-    /* --botao-ativo: rgba(55, 84, 94, 0); */
+
     --botao-inativo: #37545e4d;
-    --texto-fundo: #042b5380;
-    --texto-fundo-vignette: #37112b;
+    /* --botao-ativo: rgba(55, 84, 94, 0); */
 }
 
 body {
@@ -56,8 +61,10 @@ iframe {
 
 .botao {
     font-family: "Chakra Petch", sans-serif;
+    
     /* background-color: var(--botao-inativo); */
     background-color: var(--cor-de-fundo);
+    
     color: var(--cinza);
     display: flex;
     justify-content: center;
@@ -65,6 +72,7 @@ iframe {
     font-size: 18px;
     align-items: center;
     width: 100%;
+
     /* border-bottom: 4px solid var(--botao-ativo);
     border-left: 2px solid var(--botao-ativo);
     border-right: 2px solid var(--botao-ativo); 
@@ -89,10 +97,10 @@ iframe {
 }
 
 .botao.ativo {
-    color: var(--branco);
     /* background-color: var(--botao-ativo); */
-    background-color: transparent;
     /* border-bottom: 4px solid var(--verde); */
+    color: var(--branco);
+    background-color: transparent;
     position: relative;
 }
 
