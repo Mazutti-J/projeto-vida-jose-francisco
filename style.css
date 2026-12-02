@@ -4,7 +4,7 @@
     --cor-de-fundo: #0d0023;
     --cor-de-fundo-vignette: #000000;
     --branco: rgba(228, 204, 229, 0.75);
-    --cinza: rgba(206, 173, 207, 0.75);
+    --cinza: rgba(175, 147, 180, 0.75);
     --laranja: rgb(255 154 1 / 75%);
     --amarelo: #e1c95b;
     --amarelo-sombra: rgba(255, 154, 1, 60%);
@@ -55,7 +55,7 @@ iframe {
     font-family: "Chakra Petch", sans-serif;
     /* background-color: var(--botao-inativo); */
     background-color: var(--cor-de-fundo);
-    color: var(--amarelo);
+    color: var(--cinza);
     display: flex;
     justify-content: center;
     padding: 1em;
@@ -86,6 +86,7 @@ iframe {
 }
 
 .botao.ativo {
+    color: var(--branco);
     /* background-color: var(--botao-ativo); */
     background-color: transparent;
     /* border-bottom: 4px solid var(--verde); */
