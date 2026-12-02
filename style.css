@@ -1,8 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap');
 
 :root {
-    --cor-de-fundo: #070013;
-    --cor-de-fundo-vignette: rgb(4, 43, 83);
+    --cor-de-fundo: rgb(66, 4, 83);
+    --cor-de-fundo-vignette: #070013;
     --verde: rgb(255 154 1 / 75%);
     --branco: #e1c95b;
     --branco-sombra: rgba(255, 154, 1, 0.6);
